@@ -7,7 +7,7 @@ translations are located at dashboard/incl/lang<br>
 * locale"LANGCODE".php
 * translate the values in it
 
-# It works as follows:
+## It works as follows:
 1. scan lang foolder
 2. cuts out ".php" and "locale" from file names<br>
  result is $Lang
