@@ -8,7 +8,7 @@ translations are located at dashboard/incl/lang<br>
 * translate the values in it
 
 ## It works as follows:
-1. scan lang foolder
+1. scan lang folder
 2. cuts out ".php" and "locale" from file names<br>
  result is $Lang
 4. create link  "$Lang" to lang/switchLang.php?lang='.$Lang.'<br>
